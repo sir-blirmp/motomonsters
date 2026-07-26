@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://eo36317dprf6"]
+
+[ext_resource type="Script" uid="uid://cbp2456y16rck" path="res://scripts/main.gd" id="1_main"]
+[ext_resource type="Script" uid="uid://f56mas5chksg" path="res://scripts/sky_draw.gd" id="2_sky"]
+[ext_resource type="Script" uid="uid://dtyyrpbmk3l1q" path="res://scripts/terrain_render.gd" id="3_terrain"]
+[ext_resource type="Script" uid="uid://bp5oxocs5rr8l" path="res://scripts/world_draw.gd" id="4_world"]
+[ext_resource type="Script" uid="uid://djan3lx3jphgv" path="res://scripts/ui_draw.gd" id="5_ui"]
+
+[node name="Main" type="Node2D" unique_id=1667483732]
+script = ExtResource("1_main")
+
+[node name="Sky" type="Node2D" parent="." unique_id=613335193]
+script = ExtResource("2_sky")
+
+[node name="Terrain" type="Node2D" parent="." unique_id=1904216398]
+script = ExtResource("3_terrain")
+
+[node name="World" type="Node2D" parent="." unique_id=1249719596]
+script = ExtResource("4_world")
+
+[node name="UILayer" type="Node2D" parent="." unique_id=622267338]
+script = ExtResource("5_ui")
+
+[node name="ImportDialog" type="FileDialog" parent="." unique_id=990495346]
+title = "IMPORT TRACK"
+size = Vector2i(700, 500)
+
+[node name="ExportDialog" type="FileDialog" parent="." unique_id=764588558]
+title = "EXPORT TRACK"
+size = Vector2i(700, 500)

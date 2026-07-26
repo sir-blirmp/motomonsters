@@ -1,0 +1,22 @@
+# Godot 4+ import/cache — auto-regenerated from source assets, never commit
+.godot/
+
+# Exported builds
+/export/
+/builds/
+*.pck
+*.exe
+*.app
+*.dmg
+*.apk
+*.zip
+
+# Export presets can contain local machine paths/keystore locations —
+# uncomment the next line if you'd rather keep export_presets.cfg untracked
+# export_presets.cfg
+
+# macOS
+.DS_Store
+
+# Leftover cleanup folder from an earlier session (safe to delete by hand later)
+_to_delete/
